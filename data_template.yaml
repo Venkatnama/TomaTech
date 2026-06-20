@@ -1,0 +1,27 @@
+# YOLOv11 Dataset Configuration
+# Place your dataset under C:/Users/WINDOWS/OneDrive/Desktop/sortex/dataset/
+# The structure should be:
+# dataset/
+# ├── train/
+# │   ├── images/
+# │   └── labels/
+# ├── val/
+# │   ├── images/
+# │   └── labels/
+# └── test/
+#     ├── images/
+#     └── labels/
+
+path: C:/Users/WINDOWS/OneDrive/Desktop/sortex/dataset
+train: train/images
+val: val/images
+test: test/images
+
+# Classes mapping for tomato sorting
+names:
+  0: healthy
+  1: diseased
+  2: ripe
+  3: unripe
+  4: cracked
+  5: small
